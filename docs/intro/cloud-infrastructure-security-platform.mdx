@@ -1,0 +1,71 @@
+---
+sidebar_position: 2
+title: Cloud Infrastructure Security Platform (CISP)
+description: Understand how Cyscale connects cloud inventory, posture, identities, workloads, data, and compliance into a practical infrastructure security workflow.
+---
+
+# Cloud Infrastructure Security Platform (CISP)
+
+A **Cloud Infrastructure Security Platform (CISP)** is a practical way to describe a connected approach to protecting cloud infrastructure. It brings cloud asset visibility, security posture, identity and permission context, vulnerabilities, data exposure, compliance controls, and remediation evidence into a shared operating model.
+
+CISP is an umbrella phrase for the breadth organizations want from cloud security. It does not replace established product categories such as Cloud Security Posture Management (CSPM) or Cloud-Native Application Protection Platform (CNAPP). Cyscale is a CNAPP; its [CISP product page](https://cyscale.com/products/cloud-infrastructure-security-platform/) explains how its connected capabilities support infrastructure-wide security decisions.
+
+## What the platform should help you answer
+
+A cloud security platform is useful when it helps teams answer:
+
+- **What do we have?** Browse assets across connected providers, accounts, projects, and regions in [Inventory](../visibility/inventory.mdx).
+- **What needs attention?** Review posture failures, [alerts](../security/alerts.md), vulnerabilities, and compliance coverage.
+- **Why does it matter?** Use [Knowledge Graph Insights](../visibility/knowledge-graph-insights.mdx) to understand relationships among infrastructure, identities, workloads, data, and findings.
+- **Who can act?** Use [identity and permission insights](../security/identity-insights.mdx), ownership context, and remediation guidance to route work.
+- **How do we track our requirements?** Assess standards and [custom controls](../visibility/query-builder-and-custom-controls.mdx) against cloud configuration evidence.
+
+## How Cyscale connects infrastructure security
+
+Cyscale connects cloud environments through provider-specific connectors. Consult the current setup and permission guidance for [AWS](../connectors/aws.mdx), [Azure](../connectors/azure.mdx), [Google Cloud](../connectors/gcp.mdx), and [Alibaba Cloud](../connectors/alibaba.mdx). [Organization onboarding](../connectors/organization-onboarding.mdx) describes supported large-estate workflows.
+
+Most cloud-account connections use provider APIs. Kubernetes visibility uses the Cyscale Kubernetes agent to collect cluster and workload context; see [Kubernetes connector setup](../connectors/kubernetes.mdx). Collection scope and required permissions vary by connector, so review the relevant guide before onboarding.
+
+After synchronization, Cyscale makes discovered resources available in Inventory and evaluates applicable security controls. The Security Knowledge Graph links assets, identities, permissions, workloads, data, vulnerabilities, and compliance context. This relationship model helps teams investigate whether a finding is exposed, reachable, or connected to sensitive resources instead of treating every alert as an isolated item.
+
+Cyscale capabilities include:
+
+- Cloud asset inventory and posture assessment
+- Identity and permission insights
+- Vulnerability and workload context
+- Kubernetes security visibility
+- Data Security and AI Security capabilities, when enabled for the account
+- Compliance standards, custom controls, and evidence workflows
+- Alert triage, remediation guidance, and reporting
+
+Use the feature guides for operational details:
+
+- [Alerts](../security/alerts.md)
+- [Vulnerability Management](../security/vulnerability-management.mdx)
+- [Identity and Permission Insights](../security/identity-insights.mdx)
+- [AI Security](../security/ai-security.mdx)
+- [Knowledge Graph Insights](../visibility/knowledge-graph-insights.mdx)
+- [Query Builder and Custom Controls](../visibility/query-builder-and-custom-controls.mdx)
+- [Standards and compliance](../compliance/standards.md)
+
+## CISP, CNAPP, and CSPM
+
+| Term | Scope | Practical meaning |
+| --- | --- | --- |
+| CISP | Broad cloud infrastructure security outcomes | A useful umbrella for connected visibility, assessment, prioritization, and remediation |
+| CNAPP | Cloud-native application protection across development and production | An established platform category that integrates cloud security capabilities |
+| CSPM | Cloud configuration and posture | A capability for detecting misconfigurations and policy gaps |
+
+When evaluating a platform, confirm which capabilities are generally available, which require an enabled module, how each connector collects data, and what permissions it needs. Review coverage using your own cloud services and workflows.
+
+## A practical evaluation checklist
+
+- Check provider, service, account, and region coverage against your architecture.
+- Verify connector permissions and whether collection uses APIs, provider-native signals, or an agent.
+- Ask the vendor to explain one risk path using your own assets, identities, and exposure context.
+- Confirm why one finding is prioritized over another and inspect the underlying evidence.
+- Check how controls map to your frameworks and whether you can define organization-specific rules.
+- Follow a finding from detection through assignment, remediation guidance, and closure.
+- Confirm how sync cadence, exceptions, and reporting support your operational process.
+
+For conceptual buying guidance, see the [Cyscale Cloud Infrastructure Security Platform page](https://cyscale.com/products/cloud-infrastructure-security-platform/) and [CISP buyer guide](https://cyscale.com/blog/cloud-infrastructure-security-platform-cisp-guide/). To begin implementation, start with [Getting Started](../getting-started.mdx) and the provider connector guides above.
