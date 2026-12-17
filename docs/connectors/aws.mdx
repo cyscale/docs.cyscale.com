@@ -163,7 +163,7 @@ If you add OUs that were not initially covered by the CloudFormation StackSet, y
 
 ## Vulnerabilities
 
-Cyscale pulls vulnerabilities/findings reported by [Amazon Inspector](https://docs.aws.amazon.com/inspector/latest/user/what-is-inspector.html) (EC2 instances, Lambda functions, ECR images) and [ECR Basic Scanning](https://docs.aws.amazon.com/AmazonECR/latest/userguide/image-scanning-basic.html) (ECR images). We recommend using them if possible.
+Cyscale can import findings from [Amazon Inspector](https://docs.aws.amazon.com/inspector/latest/user/what-is-inspector.html) for EC2 instances, Lambda functions, and ECR images, and from [ECR Basic Scanning](https://docs.aws.amazon.com/AmazonECR/latest/userguide/image-scanning-basic.html) for ECR images. Enable the relevant scanning service in AWS and make sure the connector can read the findings. See [Import cloud findings](../security/vulnerability-management.mdx#import-cloud-findings) for the steps in Cyscale.
 
 Cyscale will show you all findings alongside the **CVE ID** (and the reference in [MITRE](https://cve.mitre.org/cve/)), **Severity**, Affected **Packages**, **Description** of the CVE and the **Remediation** steps.
 

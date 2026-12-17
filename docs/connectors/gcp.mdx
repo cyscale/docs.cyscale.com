@@ -115,9 +115,9 @@ You can update the following information for your Google Cloud cloud accounts:
 
 ## Vulnerabilities
 
-If you are using the [OS scanning](https://cloud.google.com/artifact-analysis/docs/os-overview) feature of [Artifact Registry](https://cloud.google.com/artifact-registry), Cyscale will automatically pull the reported vulnerability findings, enrich them from other sources, and display the findings in the context of your infrastructure (e.g. on the Cloud Run services running the vulnerable images):
+Cyscale can import [VM Manager](https://docs.cloud.google.com/compute/vm-manager/docs/setup) vulnerability reports for Compute Engine VMs and [Artifact Analysis](https://docs.cloud.google.com/artifact-analysis/docs/access-control) findings for container images in your inventory. Set up VM Manager and OS inventory or enable image scanning, depending on what you want to monitor. Make sure the connector can read the corresponding reports and inventory or image findings.
 
-![OS Scanning findings for Cloud Run](/img/gcp-vulnerabilities.png)
+See [Import cloud findings](../security/vulnerability-management.mdx#import-cloud-findings) for the steps in Cyscale.
 
 ## Coverage Highlights
 
@@ -126,7 +126,7 @@ Recent Google Cloud coverage additions include:
 - Cloud Run services and revisions, together with their relationships to Secret Manager, Cloud SQL, load balancers, and other supporting services
 - Cloud Functions 2nd Gen
 - Serverless VPC Access connectors
-- Artifact Registry repositories and vulnerability context from Artifact Analysis / OS scanning
+- Artifact Registry repositories and image vulnerability findings from Artifact Analysis
 - Container Registry (GCR) usage visibility
 - Secret Manager relationships
 - Vertex AI models, endpoints, datasets, feature stores, and related AI Security context when the AI Security module and permissions are enabled

@@ -127,6 +127,12 @@ You can update the following information for your Azure cloud accounts:
 
 <Sync />
 
+## Vulnerabilities
+
+Cyscale can import [Microsoft Defender for Cloud](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction) findings for Azure VMs and Azure Container Registry images in your inventory. Enable vulnerability assessment in Defender for Cloud and make sure the connector has read access to [Defender assessments](https://learn.microsoft.com/en-us/azure/role-based-access-control/permissions/security) in the connected subscription.
+
+See [Import cloud findings](../security/vulnerability-management.mdx#import-cloud-findings) for the steps in Cyscale.
+
 ## Service Coverage
 
 The Azure resources that Cyscale can handle are listed in the tables below, along with the number of controls that check their configuration:
